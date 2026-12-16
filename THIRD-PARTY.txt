@@ -1,0 +1,12 @@
+This site runs these open-source engines in your browser. Their source code and licences:
+
+FFmpeg (ffmpeg.wasm core, GPL-2.0-or-later)  https://github.com/ffmpegwasm/ffmpeg.wasm
+ImageMagick (magick-wasm, Apache-2.0)        https://github.com/dlemstra/magick-wasm
+libarchive (libarchive.js, MIT/BSD)          https://github.com/nika-begiashvili/libarchivejs
+SQLite (sql.js, MIT)                         https://github.com/sql-js/sql.js
+WOFF2 (fonteditor-core, MIT)                 https://github.com/kekee000/fonteditor-core
+Tesseract OCR (tesseract.js, Apache-2.0)     https://github.com/naptha/tesseract.js
+PDF.js (Apache-2.0)                          https://github.com/mozilla/pdf.js
+pdf-lib (MIT)                                https://github.com/Hopding/pdf-lib
+
+Bundled fonts carry their own licence files in the fonts/ folder.
